@@ -1,6 +1,6 @@
 ---
 name: sigmaos-permissions-maintenance
-description: Maintain SigmaOS-permissions (system): App permission model: network, filesystem, camera, microphone, notification access
+description: "Maintain SigmaOS-permissions (system): App permission model: network, filesystem, camera, microphone, notification access"
 ---
 
 # SigmaOS-permissions Maintenance & Parity Skill
