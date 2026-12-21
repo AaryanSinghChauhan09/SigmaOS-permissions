@@ -7,7 +7,7 @@ description = "App permission model: network, filesystem, camera, microphone, no
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-permissions"]
 depends_on = []
 
 [maturity]
