@@ -6,6 +6,12 @@
 - **Tests:** `tests/` present
 - **Provides:** `component`
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-application-permission-management`
+
+Generated scaffold stub; working implementation already exists in SigmaOS-application-permission-management. Repo archived (reversible via unarchive).
+
 ## Next milestone
 
 Hardware and runtime integration
