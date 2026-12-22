@@ -4,7 +4,7 @@ App permission model: network, filesystem, camera, microphone, notification acce
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-permissions`
 - **Maturity:** Implemented
 - **Language:** rust
 
