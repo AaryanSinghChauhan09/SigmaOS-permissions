@@ -3,7 +3,7 @@ name = "SigmaOS-permissions"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS permissions component"
+description = "App permission model: network, filesystem, camera, microphone, notification access"
 
 [lib]
 name = "permissions"
